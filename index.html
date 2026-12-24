@@ -1,6 +1,18 @@
  <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "6b7d6a6e-0501-4105-af02-e5496a0a657f",
+       notifyButton: {
+        enable: true,
+      },
+    });
+  });
+</script>
     <meta name="google-site-verification" content="rsjRMbM0vnqCMb6G1JefW1vwnsJUT-t8F2SrHw3rceM" />
                     <meta name="author" content="deepak aggarwal/">
              <meta name="og:site_name" content="https://deepakag285-stack.github.io/deepak-11/"/>
